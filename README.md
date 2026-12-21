@@ -1,31 +1,11 @@
-# logica-de-programacao
-Exercícios e estudos de lógica de programação utilizando os conteúdos do Dev Dojo.
-Lógica de Programação
+# Lógica de programação com Java
 
-Repositório destinado aos meus estudos e exercícios de lógica de programação, com o objetivo de desenvolver e fortalecer minha capacidade de resolução de problemas e raciocínio lógico.
+Exercícios que fiz durante o curso de **Lógica de Programação do DevDojo**, ministrado por **Willian Suane**. Este repositório registra minha prática com condicionais, estruturas de repetição e resolução de problemas em Java.
 
-📚 Conteúdo
+## Onde começar
 
-Os exercícios foram desenvolvidos durante meus estudos com o curso de Lógica de Programação do Dev Dojo, ministrado por Willian Suane.
+Os arquivos estão na pasta [`exercicios/`](exercicios/), organizados por assunto. São exercícios independentes, não um único aplicativo. Para explorar um deles, abra o arquivo correspondente em uma IDE com um JDK configurado e execute a classe que contém o método `main`.
 
-Neste repositório estão registrados os exercícios propostos ao longo das aulas, além de práticas realizadas para fixar os conceitos aprendidos.
+## Trilha de estudos
 
-🎯 Objetivos
-
-Desenvolver o raciocínio lógico.
-
-Compreender os fundamentos da programação.
-
-Praticar a resolução de problemas.
-
-Construir uma base sólida para estudar Java e desenvolvimento Backend.
-
-🚀 Próximos passos
-
-Após concluir os estudos de lógica de programação, meu próximo objetivo é aprofundar meus conhecimentos em Java, dando continuidade à minha formação em desenvolvimento Backend.
-
-Status: Curso de Lógica de Programação concluído.
-
-Instituição de ensino: Dev Dojo
-
-Instrutor: Willian Suane
+Concluí o curso de lógica. Meu próximo passo é aprofundar os fundamentos de Java e, depois, estudar desenvolvimento backend com Spring Boot.
