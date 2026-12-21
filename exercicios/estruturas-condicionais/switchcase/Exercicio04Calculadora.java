@@ -1,5 +1,9 @@
 import java.util.Scanner;
 
+/*
+Receba dois números e uma operação matemática (+, -, *, /). Exiba o resultado da operação escolhida.
+Trate operações inválidas e divisões por zero.
+ */
 public class Exercicio04Calculadora {
     static void main() {
         Scanner scanner = new Scanner(System.in);
