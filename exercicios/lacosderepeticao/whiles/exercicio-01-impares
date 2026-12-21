@@ -1,0 +1,14 @@
+public class Aula02ExerciciosImpares {
+    static void main() {
+        Scanner Teclado = new Scanner(System.in);
+        System.out.println("Digite o numero: ");
+        int valorFinal = Teclado.nextInt();
+        int i = 0;
+        while (i <= valorFinal) {
+            if (i % 2 != 0) {
+                System.out.println("i = " + i);
+            }
+            i = i + 1;
+        }
+    }
+}
