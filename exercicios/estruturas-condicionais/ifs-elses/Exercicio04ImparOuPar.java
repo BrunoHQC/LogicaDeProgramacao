@@ -1,4 +1,4 @@
-public class ImparOuPar {
+public class Exercicio04ImparOuPar {
     static void main() {
         //+ - / * %
         int numero = 573;

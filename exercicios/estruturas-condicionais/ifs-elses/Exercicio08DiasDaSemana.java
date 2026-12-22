@@ -1,6 +1,6 @@
 // Receba um número inteiro do usuário e imprima o dia da semana correspondente
 // Sendo 1 segunda-feira
-public class DiasDaSemana {
+public class Exercicio08DiasDaSemana {
     static void main() {
         int dia = 1;
         if(dia == 1){

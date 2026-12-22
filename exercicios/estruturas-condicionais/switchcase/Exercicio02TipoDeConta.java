@@ -5,7 +5,7 @@
 //CONTA_CORRENTE 0.02%
 //CONTA_INVESTIMENTO 0.1%
 //Caso a conta não exista imprima conta não existente
-public class Aula02TupoDeConta {
+public class Exercicio02TipoDeConta {
     static void main() {
         String tipoConta = "CONTA_POUPANCA";
         switch (tipoConta) {

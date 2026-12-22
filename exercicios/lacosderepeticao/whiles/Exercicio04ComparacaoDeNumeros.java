@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class Aula05DoWhile {
+public class Exercicio04ComparacaoDeNumeros {
     static void main() {
         int desejaContinuar = 1;
         Scanner scanner = new Scanner(System.in);

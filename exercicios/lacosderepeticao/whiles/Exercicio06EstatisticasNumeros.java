@@ -4,7 +4,7 @@ import java.util.Scanner;
 Receba números inteiros até que o usuário digite 0. Ao finalizar, exiba a quantidade de números informados, a soma, a média, o maior e o menor número.
  O zero não deve entrar nos cálculos. Trate o caso em que nenhum número é informado.
  */
-public class EstatisticasNumeros {
+public class Exercicio06EstatisticasNumeros {
     static void main() {
         Scanner scanner = new Scanner(System.in);
         int numeroDigitado;

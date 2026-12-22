@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class Aula04ExercicioArraysMelhorado {
+public class Exercicio01MultiplicacaoDeVetoresRevisao {
     static void main() {
         int[] array1 = new int[3];
         int[] array2 = new int[3];

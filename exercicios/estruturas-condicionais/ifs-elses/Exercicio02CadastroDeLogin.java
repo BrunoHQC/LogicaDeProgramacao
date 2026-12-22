@@ -7,7 +7,7 @@ O usuário não pode deixar vazio "", ou criar um usuário com o login "admin" o
 Se o valor entrado for válido, o sistema deverá exibir uma mensagem <nome do usuário> cadastrado com sucesso
 Senão o sistema deverá mostrar o erro "Usuário inválido"
  */
-public class CadastroDeLogin {
+public class Exercicio02CadastroDeLogin {
     static void main() {
         Scanner input = new Scanner(System.in);
         System.out.println("Digite o login: ");

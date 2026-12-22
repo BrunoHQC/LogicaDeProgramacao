@@ -8,7 +8,7 @@ Entre 16 e 19 anos: <Nome> Participara da categoria Pré-Adulto
 Acima de 20 anos: <Nome> Participara da categoria Adulto
 Para que eu possa rapidamente classificar todos os participantes
  */
-public class TorneioDeNatacao {
+public class Exercicio06TorneioDeNatacao {
     static void main() {
         Scanner input = new Scanner(System.in);
         System.out.println("Digite seu nome: ");

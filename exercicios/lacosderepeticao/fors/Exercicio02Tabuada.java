@@ -1,7 +1,7 @@
 /*
 Eu como usuário gostaria de um sistema que fizesse automaticamente a tabuada de 1 a 10
  */
-public class Aula03ExercicioForAninhado {
+public class Exercicio02Tabuada {
     static void main() {
         for (int i = 1; i <= 10 ; i++) {
             System.out.println("Fazendo tabuada do númeo: "+ i);

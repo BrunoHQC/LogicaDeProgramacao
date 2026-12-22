@@ -1,4 +1,4 @@
-public class ImpostoDeRenda {
+public class Exercicio07ImpostoDeRenda {
     static void main() {
         double salario = 23500D;
         if (salario <= 1903.98) {

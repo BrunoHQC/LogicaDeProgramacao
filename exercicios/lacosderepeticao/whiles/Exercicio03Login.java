@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class Aula04ExercicioLogin {
+public class Exercicio03Login {
     static void main() {
         Scanner scanner = new Scanner(System.in);
         final String login = "Brunohqc";

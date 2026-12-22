@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class Aula03Menu {
+public class Exercicio02Menu {
     static void main() {
         Scanner teclado = new Scanner(System.in);
         int opcao = 0;

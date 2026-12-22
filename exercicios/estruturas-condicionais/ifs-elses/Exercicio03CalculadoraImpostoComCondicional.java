@@ -5,7 +5,7 @@ senão imprima 15% do valor
 Desafio: Utilize apenas uma variável para guardar  o resultado e imprimir no final
 Desafio2: Diga na impressão se é 30% ou 10%
  */
-public class CalculadoraImpostoComCondicional {
+public class Exercicio03CalculadoraImpostoComCondicional {
     static void main() {
         float salario = 4700.50F;
         float resultado = 0F;

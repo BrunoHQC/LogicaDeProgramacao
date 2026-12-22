@@ -1,4 +1,4 @@
-public class Aula01DiasDaSemana {
+public class Exercicio01DiasDaSemana {
     static void main() {
         int dia = 1;
         switch (dia) {
